@@ -17,7 +17,7 @@
     <Description>-</Description>
     <NeutralLanguage>en</NeutralLanguage>
     <LangVersion>latest</LangVersion>
-    <RollForward>latestMajor</RollForward>
+    <RollForward>Major</RollForward>
     <Configurations>$(Configurations);Integration</Configurations>
     <DebugType>embedded</DebugType>
     <Deterministic>true</Deterministic>
@@ -35,6 +35,7 @@
     <OptionalWarnings>CS1572;CS1573;CS1574;CS1711;CS1712;CS1734;CS1735;CA1513;SA1107;SA1116;SA1117;SA1201;SA1202;SA1203;SA1214;SA1402;SYSLIB1045</OptionalWarnings>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <BeforeTargetFrameworkInferenceTargets>$(MSBuildThisFileDirectory)\Runtime.targets</BeforeTargetFrameworkInferenceTargets>
+    <ProduceReferenceAssembly>true</ProduceReferenceAssembly>
   </PropertyGroup>
 
   <PropertyGroup Label="DevelopmentProjectSettings" Condition="'$(Configuration)' != 'Integration'">
@@ -61,7 +62,11 @@
       <Visible>false</Visible>
     </AdditionalFiles>
     <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.txt">
-      <Link>BannedSymbols.Dnet.Shared.txt</Link>
+      <Link>BannedSymbols.shared.txt</Link>
+      <Visible>false</Visible>
+    </AdditionalFiles>
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.Overridable.txt">
+      <Link>BannedSymbols.Overridable.shared.txt</Link>
       <Visible>false</Visible>
     </AdditionalFiles>
   </ItemGroup>
@@ -71,5 +76,9 @@
     <PackageReference Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0" PrivateAssets="All" />
     <PackageReference Include="ErrorProne.NET.CoreAnalyzers" Version="0.7.0-beta.1" PrivateAssets="All" />
     <PackageReference Include="ErrorProne.NET.Structs" Version="0.6.1-beta.1" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup Label="SecurityReferences">
+    <PackageReference Include="NuGetCooldown.MSBuild" Version="1.1.0" PrivateAssets="all" />
   </ItemGroup>
 </Project>

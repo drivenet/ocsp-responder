@@ -1,0 +1,1 @@
+M:System.Diagnostics.Stopwatch.GetTimestamp();Use System.TimeProvider.GetTimestamp() instead, unless performance-constrained

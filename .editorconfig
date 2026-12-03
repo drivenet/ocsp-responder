@@ -63,3 +63,7 @@ trim_trailing_whitespace = true
 [*.{bat,cmd,ps1,psd1,psm1}]
 end_of_line = crlf
 trim_trailing_whitespace = true
+
+
+[*.{ps1,psd1,psm1}]
+charset = utf-8-bom

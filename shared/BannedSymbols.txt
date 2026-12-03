@@ -37,32 +37,31 @@ M:System.Threading.Thread.VolatileWrite(System.IntPtr@,System.IntPtr);Use Volati
 M:System.Threading.Thread.VolatileWrite(System.UIntPtr@,System.UIntPtr);Use Volatile.Write instead, this method is considered legacy
 P:System.DateTime.Now;Use System.TimeProvider.GetLocalNow()/GetLocalDateTime() instead
 P:System.DateTimeOffset.Now;Use System.TimeProvider.GetLocalNow() instead
-P:System.DateTimeOffset.Date;Do not use this property, since its value kind is DateTimeKind.Unspecified
 M:System.Random.#ctor();Use overload with specified seed instead
-M:System.Text.StringBuilder.Append(System.Object);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.SByte);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Byte);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Int16);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.UInt16);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Int32);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.UInt32);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Int64);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.UInt64);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Single);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Double);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Append(System.Decimal);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Object);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.SByte);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Byte);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Int16);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.UInt16);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Int32);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.UInt32);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Int64);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.UInt64);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Single);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Double);Use AppendFormat(IFormatProvider,..) instead
-M:System.Text.StringBuilder.Insert(System.Int32,System.Decimal);Use AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Object);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.SByte);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Byte);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Int16);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.UInt16);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Int32);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.UInt32);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Int64);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.UInt64);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Single);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Double);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Append(System.Decimal);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Object);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.SByte);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Byte);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Int16);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.UInt16);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Int32);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.UInt32);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Int64);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.UInt64);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Single);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Double);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
+M:System.Text.StringBuilder.Insert(System.Int32,System.Decimal);Use ToString(IFormatProvider)/ToString(string,IFormatProvider) or AppendFormat(IFormatProvider,..) instead
 M:System.Delegate.DynamicInvoke(System.Object[]);Use typed delegates instead
 P:System.Collections.Concurrent.ConcurrentDictionary`2.Count;Use Interlocked counting instead, since this property is very slow
 P:System.Collections.Concurrent.ConcurrentDictionary`2.IsEmpty;Use Interlocked counting instead, since this property is very slow
@@ -89,8 +88,9 @@ T:System.ComponentModel.Composition.SharedAttribute;Use types from System.Compos
 T:System.ComponentModel.Composition.SharingBoundaryAttribute;Use types from System.Composition instead
 T:System.ComponentModel.Composition.Convention.AttributedModelProvider;Use types from System.Composition instead
 T:System.Threading.Timer;Use System.TimeProvider.CreateTimer instead
+M:System.Threading.AsyncLocal`1.#ctor();Do not use this type if ASP.NET request pipeline is used, values will not get synced between pipeline stages. Either use IAmbientContext or manually sync values in the custom ASP.NET module
+M:System.Threading.AsyncLocal`1.#ctor(System.Action{System.Threading.AsyncLocalValueChangedArgs{`0}});Do not use this type if ASP.NET request pipeline is used, values will not get synced between pipeline stages. Either use IAmbientContext or manually sync values in the custom ASP.NET module
 T:System.Timers.Timer;Use System.TimeProvider.CreateTimer instead
-M:System.DateTimeOffset.#ctor(System.DateTime);Use DateTimeOffset constructor with a specified offset, checking the DateTime.Kind, since this constructor is very prone to timezone errors
 M:System.DateTimeOffset.op_Implicit(System.DateTime);Use DateTimeOffset constructor with a specified offset, checking the DateTime.Kind, since this constructor is very prone to timezone errors
 P:System.DateTimeOffset.DateTime;Prefer using DateTimeOffset directly or create instances of DateTime with TimeProvider.GetUtcDateTime/GetLocalDateTime, use this property only if TZ-specific calendar date is required
 T:System.Threading.LazyInitializer;Use System.Lazy<> instead, LazyInitializer is NRT-unfriendly for old netstandard
@@ -103,8 +103,6 @@ M:System.Diagnostics.Debug.Assert(System.Boolean,System.Diagnostics.Debug.Assert
 M:System.Diagnostics.Debug.Assert(System.Boolean,System.Diagnostics.Debug.AssertInterpolatedStringHandler,System.Diagnostics.Debug.AssertInterpolatedStringHandler);Do not use Debug.Assert since it may not do what you're expecting;plain "if + throw" works better
 P:System.Web.HttpResponse.RedirectLocation;Use only Redirect methods, because the have additional security checks
 P:System.Web.HttpResponseBase.RedirectLocation;Use only Redirect methods, because the have additional security checks
-P:System.Web.HttpRequest.UrlReferrer;Do not use this property since it throws on invalid referrer
-P:System.Web.HttpRequestBase.UrlReferrer;Do not use this property since it throws on invalid referrer
 M:MongoDB.Driver.FilterDefinition`1.op_Implicit(System.Linq.Expressions.Expression{System.Func{`0,System.Boolean}});Use specific expressions like Eq, etc. instead of expression-based filters since they are very slow
 M:MongoDB.Driver.FilterDefinitionBuilder`1.ElemMatch``1(System.Linq.Expressions.Expression{System.Func{`0,System.Collections.Generic.IEnumerable{``0}}},System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}});Use specific expressions like Eq, etc. instead of expression-based filters since they are very slow
 M:MongoDB.Driver.FilterDefinitionBuilder`1.OfType``1(System.Linq.Expressions.Expression{System.Func{``0,System.Boolean}});Use specific expressions like Eq, etc. instead of expression-based filters since they are very slow
@@ -231,11 +229,14 @@ M:MongoDB.Driver.IAsyncCursorExtensions.FirstOrDefaultAsync``1(MongoDB.Driver.IA
 M:MongoDB.Driver.IAsyncCursorExtensions.SingleAsync``1(MongoDB.Driver.IAsyncCursor{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
 M:MongoDB.Driver.IAsyncCursorExtensions.SingleOrDefaultAsync``1(MongoDB.Driver.IAsyncCursor{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
 M:MongoDB.Driver.IAsyncCursorExtensions.AnyAsync``1(MongoDB.Driver.IAsyncCursor{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
+M:MongoDB.Driver.IAsyncCursorExtensions.ToAsyncEnumerable``1(MongoDB.Driver.IAsyncCursor{``0});Use FindAsync instead, since this method uses IAsyncCursor internally
 M:MongoDB.Driver.IAsyncCursorSourceExtensions.FirstAsync``1(MongoDB.Driver.IAsyncCursorSource{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
 M:MongoDB.Driver.IAsyncCursorSourceExtensions.FirstOrDefaultAsync``1(MongoDB.Driver.IAsyncCursorSource{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
 M:MongoDB.Driver.IAsyncCursorSourceExtensions.SingleAsync``1(MongoDB.Driver.IAsyncCursorSource{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
 M:MongoDB.Driver.IAsyncCursorSourceExtensions.SingleOrDefaultAsync``1(MongoDB.Driver.IAsyncCursorSource{``0},System.Threading.CancellationToken);Use synchronous version of this method unless you need explicit concurrency and cancellation capabilities, or the query is expected to be lengthy
+M:MongoDB.Driver.IAsyncCursorSourceExtensions.ToAsyncEnumerable``1(MongoDB.Driver.IAsyncCursorSource{``0});Use FindAsync instead, since this method uses ToCursor internally
 M:System.Threading.Tasks.TaskFactory.StartNew(System.Action); Use Task.Run instead for better default behavior and to avoid potential issues with the TaskScheduler or prefer the non-banned overload StartNew(Action, CancellationToken, TaskCreationOptions, TaskScheduler)
+M:MongoDB.Driver.IAsyncCursorSource`1.ToCursor(System.Threading.CancellationToken);Use simple Find or FindAsync instead, since iterating cursors synchronously might block
 M:System.Threading.Tasks.TaskFactory.StartNew(System.Action,System.Threading.CancellationToken); Use Task.Run instead for better default behavior and to avoid potential issues with the TaskScheduler or prefer the non-banned overload StartNew(Action, CancellationToken, TaskCreationOptions, TaskScheduler)
 M:System.Threading.Tasks.TaskFactory.StartNew(System.Action,System.Threading.Tasks.TaskCreationOptions); Use Task.Run instead for better default behavior and to avoid potential issues with the TaskScheduler or prefer the non-banned overload StartNew(Action, CancellationToken, TaskCreationOptions, TaskScheduler)
 M:System.Threading.Tasks.TaskFactory.StartNew``1(System.Func{``0}); Use Task.Run instead for better default behavior and to avoid potential issues with the TaskScheduler or prefer the non-banned overload StartNew(Action, CancellationToken, TaskCreationOptions, TaskScheduler)
@@ -275,3 +276,32 @@ M:System.Threading.Tasks.Parallel.For``1(System.Int64,System.Int64,System.Func{`
 M:System.Threading.Tasks.TaskCompletionSource`1.#ctor();Use constructor overload that specifies TaskCreationOptions to make sure that you choose whether to run continuations asynchronously
 M:System.Threading.Tasks.TaskCompletionSource`1.#ctor(System.Object);Use constructor overload that specifies TaskCreationOptions to make sure that you choose whether to run continuations asynchronously
 M:System.IO.Stream.Close();Use Dispose instead and do not override this method (https://learn.microsoft.com/en-us/dotnet/api/system.io.stream.close?view=netstandard-2.0#notes-to-inheritors)
+M:System.IO.Stream.Read(System.Byte[],System.Int32,System.Int32);May read fewer bytes than requested: use ReadExactly/ReadAtLeast, or loop until 0 is returned and check the resulting count
+M:System.IO.Stream.Read(System.Span{System.Byte});May read fewer bytes than requested: use ReadExactly/ReadAtLeast, or loop until 0 is returned and check the resulting count
+M:System.IO.Stream.ReadAsync(System.Byte[],System.Int32,System.Int32);May read fewer bytes than requested: use ReadExactlyAsync/ReadAtLeastAsync, or loop until 0 is returned and check the resulting count
+M:System.IO.Stream.ReadAsync(System.Byte[],System.Int32,System.Int32,System.Threading.CancellationToken);May read fewer bytes than requested: use ReadExactlyAsync/ReadAtLeastAsync, or loop until 0 is returned and check the resulting count
+M:System.IO.Stream.ReadAsync(System.Memory{System.Byte},System.Threading.CancellationToken);May read fewer bytes than requested: use ReadExactlyAsync/ReadAtLeastAsync, or loop until 0 is returned and check the resulting count
+M:System.IO.TextReader.Read(System.Char[],System.Int32,System.Int32);
+M:System.IO.TextReader.Read(System.Span{System.Char});May read fewer chars than requested: use ReadBlock/ReadToEnd, or loop until 0 is returned and check the resulting count
+M:System.IO.TextReader.ReadAsync(System.Char[],System.Int32,System.Int32);May read fewer chars than requested: use ReadBlockAsync/ReadToEndAsync, or loop until 0 is returned and check the resulting count
+M:System.IO.TextReader.ReadAsync(System.Memory{System.Char},System.Threading.CancellationToken);May read fewer chars than requested: use ReadBlockAsync/ReadToEndAsync, or loop until 0 is returned and check the resulting count
+M:System.IO.BinaryReader.Read(System.Byte[],System.Int32,System.Int32);May read fewer bytes than requested: loop until 0 is returned and check the resulting count
+M:System.IO.BinaryReader.Read(System.Span{System.Byte});May read fewer bytes than requested: loop until 0 is returned and check the resulting count
+M:System.IO.BinaryReader.Read(System.Char[],System.Int32,System.Int32);May read fewer chars than requested: loop until 0 is returned and check the resulting count
+M:System.IO.BinaryReader.Read(System.Span{System.Char});May read fewer chars than requested: loop until 0 is returned and check the resulting count
+M:System.IO.BinaryReader.ReadBytes(System.Int32);Returns a shorter array instead of throwing at end of stream: check the resulting array length
+M:System.IO.BinaryReader.ReadChars(System.Int32);Returns a shorter array instead of throwing at end of stream: check the resulting array length
+M:System.Net.Sockets.Socket.Receive(System.Byte[]);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Byte[],System.Net.Sockets.SocketFlags);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Byte[],System.Int32,System.Net.Sockets.SocketFlags);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Byte[],System.Int32,System.Int32,System.Net.Sockets.SocketFlags);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Byte[],System.Int32,System.Int32,System.Net.Sockets.SocketFlags,System.Net.Sockets.SocketError@);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Span{System.Byte});May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Span{System.Byte},System.Net.Sockets.SocketFlags);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.Receive(System.Span{System.Byte},System.Net.Sockets.SocketFlags,System.Net.Sockets.SocketError@);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactly/ReadAtLeast
+M:System.Net.Sockets.Socket.ReceiveAsync(System.ArraySegment{System.Byte});May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactlyAsync/ReadAtLeastAsync
+M:System.Net.Sockets.Socket.ReceiveAsync(System.ArraySegment{System.Byte},System.Net.Sockets.SocketFlags);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactlyAsync/ReadAtLeastAsync
+M:System.Net.Sockets.Socket.ReceiveAsync(System.Memory{System.Byte},System.Threading.CancellationToken);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactlyAsync/ReadAtLeastAsync
+M:System.Net.Sockets.Socket.ReceiveAsync(System.Memory{System.Byte},System.Net.Sockets.SocketFlags,System.Threading.CancellationToken);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactlyAsync/ReadAtLeastAsync
+M:System.Net.Sockets.SocketTaskExtensions.ReceiveAsync(System.Net.Sockets.Socket,System.ArraySegment{System.Byte},System.Net.Sockets.SocketFlags);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactlyAsync/ReadAtLeastAsync
+M:System.Net.Sockets.SocketTaskExtensions.ReceiveAsync(System.Net.Sockets.Socket,System.Memory{System.Byte},System.Net.Sockets.SocketFlags,System.Threading.CancellationToken);May receive fewer bytes than requested: loop until 0 is returned and check the resulting count, or use NetworkStream with ReadExactlyAsync/ReadAtLeastAsync

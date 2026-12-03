@@ -4,7 +4,11 @@
 
   <ItemGroup Label="DefaultAnalyzerFiles">
     <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.Default.txt">
-      <Link>BannedSymbols.Default.Dnet.Shared.txt</Link>
+      <Link>BannedSymbols.Default.shared.txt</Link>
+      <Visible>false</Visible>
+    </AdditionalFiles>
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)\BannedSymbols.Default.Overridable.txt">
+      <Link>BannedSymbols.Default.Overridable.shared.txt</Link>
       <Visible>false</Visible>
     </AdditionalFiles>
   </ItemGroup>

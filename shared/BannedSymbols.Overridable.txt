@@ -1,0 +1,4 @@
+P:System.DateTimeOffset.Date;Do not use this property, since its value kind is DateTimeKind.Unspecified
+M:System.DateTimeOffset.#ctor(System.DateTime);Use DateTimeOffset constructor with a specified offset, checking the DateTime.Kind, since this constructor is very prone to timezone errors
+P:System.Web.HttpRequest.UrlReferrer;Do not use this property since it throws on invalid referrer
+P:System.Web.HttpRequestBase.UrlReferrer;Do not use this property since it throws on invalid referrer

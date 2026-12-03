@@ -1,5 +1,4 @@
 M:System.IO.MemoryStream.ToArray();Use MemoryStream.GetBuffer() instead, unless a strict-sized array is required
-M:System.Diagnostics.Stopwatch.GetTimestamp();Use System.TimeProvider.GetTimestamp() instead, unless performance-constrained
 P:MongoDB.Driver.WriteConcern.Unacknowledged;Use W1 write concern instead
 P:MongoDB.Driver.WriteConcern.Acknowledged;Consider using WMajority or W1 write concerns instead
 P:MongoDB.Driver.WriteConcern.W2;Use WMajority write concern instead
