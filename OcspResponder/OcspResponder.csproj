@@ -6,7 +6,7 @@
     <OutputType>Exe</OutputType>
     <Nullable>enable</Nullable>
     <AssemblyName>ocsp-responder</AssemblyName>
-    <Version>1.4.1</Version>
+    <Version>1.4.2</Version>
     <NoWarn>$(NoWarn);CA1848;CA1873</NoWarn>
     <DefineConstants Condition="$(MinimalBuild) == true">$(DefineConstants);MINIMAL_BUILD</DefineConstants>
     <ServerGarbageCollection>false</ServerGarbageCollection>
@@ -15,7 +15,7 @@
 
   <ItemGroup>
     <PackageReference Include="Dnet.OcspResponder.AspNetCore" Version="1.0.5" />
-    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.13" Condition="$(MinimalBuild) != true" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="10.0.15" Condition="$(MinimalBuild) != true" />
     <PackageReference Include="Tmds.Systemd.Logging" Version="0.8.0" Condition="$(MinimalBuild) != true" />
   </ItemGroup>
 
