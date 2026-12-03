@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Security.Cryptography;
 using System.Security.Cryptography.X509Certificates;
 
@@ -6,7 +6,7 @@ namespace OcspResponder.Common;
 
 public static class X509Certificate2Extensions
 {
-    private static readonly RandomNumberGenerator _rng = RandomNumberGenerator.Create();
+    private static readonly RandomNumberGenerator Rng = RandomNumberGenerator.Create();
 
     // Unsecure intentionally since export/import is done in-memory and password is auto-generated
     private static readonly PbeParameters ExportParameters = new(PbeEncryptionAlgorithm.Aes128Cbc, HashAlgorithmName.SHA1, 1);
@@ -19,7 +19,7 @@ public static class X509Certificate2Extensions
         }
 
         var keyBytes = new byte[64];
-        _rng.GetBytes(keyBytes);
+        Rng.GetBytes(keyBytes);
         var exportedKey = privateKey.ExportEncryptedPkcs8PrivateKey(keyBytes, ExportParameters);
         var result = RSA.Create();
         try
